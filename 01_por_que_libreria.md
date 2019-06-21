@@ -1,0 +1,3 @@
+# 1. ¿Por qué la librería?
+La librería nace en el seno del [Club Robótica de Granada](https://clubroboticagranada.github.io/), con objeto de cubrir la necesidad de programar escornabot en un entorno de programación textual (IDE Arduino). Escornabot en un principio ha sido diseñado para programarlo exclusivamente con la botonera pensando en el alumnado de primaria, por tanto para alumnado más mayor y con más capacidad de abstracción (tercer ciclo de primaria y ESO) se hacía necesario adaptarle una serie de instrucciones para poder manejar escornabot con programación textual.
+La librería es desarrollada por *Prudencio Luna* (@plunax) y *Pedro Ruiz* (@pedroruizf).
