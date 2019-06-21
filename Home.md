@@ -34,5 +34,5 @@ La librería se descarga de [aquí](https://github.com/escornabot/libreria-ardui
 ## Minilecciones
 |Lección|Nombre|
 |-|-|
-|1|¿Por qué la librería?|
-|1|¿Como instalar la lirería en IDE de Arduino?|
+|1|[¿Por qué la librería?](https://github.com/escornabot/libreria-arduino/wiki/1--%C2%BFPor-qu%C3%A9-la-librer%C3%ADa%3F)|
+|1|[¿Como incorporar la librería en IDE de Arduino?](https://github.com/escornabot/libreria-arduino/wiki/2--%C2%BFC%C3%B3mo-incorporar-la-libreria-en-IDE-de-Arduino%3F)|
