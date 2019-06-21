@@ -5,7 +5,7 @@ Wiki para albergar el manual con lecciones que versan sobre el uso de la librer�
 ### Autoría de librería
 *Prudencio Luna* y *Pedro Ruiz*
 
-### Aportaciones de Librería
+### Aportaciones a Librería
 * *Jose Antonio Vacas*
 * *Maribel Ruiz Martínez*
 
