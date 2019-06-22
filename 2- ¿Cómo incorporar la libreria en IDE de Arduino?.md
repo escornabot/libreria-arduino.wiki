@@ -1,3 +1,4 @@
+# 2 - ¿Cómo incorporar la librería en IDE de Arduino?
 Para ello descargamos el archivo [escornabot.zip](https://github.com/escornabot/libreria-arduino/blob/master/escornabot.zip) de la librería, y lo incorporamos como librería a nuestro entorno arduino según la siguiente secuencia:
 
 1. Añadimos la librería .zip en la opción Menu programa > Incluir librería > Añadir librería .zip
