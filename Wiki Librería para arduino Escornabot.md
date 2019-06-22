@@ -1,4 +1,3 @@
-# Wiki Librería para arduino Escornabot
 Wiki para albergar el manual con lecciones que versan sobre el uso de la librería para controlar escornabot a través de IDE de Arduino.
 ![](images/escornabot.jpg "escornabot")
 
